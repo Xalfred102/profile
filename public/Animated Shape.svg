@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:svgjs="http://svgjs.dev/svgjs" width="1325" height="904" preserveAspectRatio="none" viewBox="0 0 1325 904"><g mask="url(&quot;#SvgjsMask1075&quot;)" fill="none"><path d="M105.82467361620442 335.6707756626578L134.66566884317803 199.98456113051316-1.0205456889665783 171.14356590353955-29.861540915940196 306.82978043568414z" fill="rgba(146, 46, 126, 0.61)" class="triangle-float1"></path><path d="M1383.9519456322455 430.8135585060561L1199.0125852125493 264.29341043430566 1032.4924371407988 449.23277085400196 1217.4317975604952 615.7529189257524z" fill="rgba(146, 46, 126, 0.61)" class="triangle-float1"></path><path d="M266.1888768144004 811.5900522937475L57.46677593757744 695.8935025394866-58.229773816683405 904.6156034163096 150.49232706013953 1020.3121531705704z" fill="rgba(146, 46, 126, 0.61)" class="triangle-float2"></path><path d="M1211.4416419056606 466.23564567042274L1289.5046303435327 586.4421065365648 1409.7110912096748 508.37911809869274 1331.6481027718028 388.1726572325507z" fill="rgba(146, 46, 126, 0.61)" class="triangle-float1"></path><path d="M482.8497901580853 400.11106455146205L360.31370817358436 462.54631680390105 422.74896042602336 585.082398788402 545.2850424105243 522.647146535963z" fill="rgba(146, 46, 126, 0.61)" class="triangle-float1"></path><path d="M897.4302481290471 646.019175329122L973.3860908428992 772.4309259224292 1099.7978414362062 696.475083208577 1023.8419987223542 570.0633326152699z" fill="rgba(146, 46, 126, 0.61)" class="triangle-float3"></path><path d="M1018.5541102604387-82.74319241807474L956.6791494214359 63.02508045974206 1102.4474222992528 124.90004129874485 1164.3223831382556-20.868231579071953z" fill="rgba(146, 46, 126, 0.61)" class="triangle-float2"></path><path d="M904.1629016439996 241.46094163759204L1052.1599209228607 58.69984335446338 869.3988226397321-89.29717592439772 721.4018033608709 93.46392235873094z" fill="rgba(146, 46, 126, 0.61)" class="triangle-float1"></path><path d="M1242.112171277851-148.67608712975297L1170.4040254228933 48.34042439770235 1367.4205369503486 120.0485702526602 1439.1286828053064-76.96794127479511z" fill="rgba(146, 46, 126, 0.61)" class="triangle-float3"></path><path d="M581.1119727555131 94.75147250278016L736.7871285534691 89.31517627156772 731.3508323222566-66.35997952638829 575.6756765243007-60.923683295175834z" fill="rgba(146, 46, 126, 0.61)" class="triangle-float3"></path><path d="M512.2304041129371 129.9327634322631L351.45643433061963-55.01653210882017 166.50713878953638 105.7574376734973 327.2811085718538 290.7067332145806z" fill="rgba(146, 46, 126, 0.61)" class="triangle-float1"></path></g><defs><mask id="SvgjsMask1075"><rect width="1325" height="904" fill="#ffffff"></rect></mask><style>
+                @keyframes float1 {
+                    0%{transform: translate(0, 0)}
+                    50%{transform: translate(-10px, 0)}
+                    100%{transform: translate(0, 0)}
+                }
+
+                .triangle-float1 {
+                    animation: float1 5s infinite;
+                }
+
+                @keyframes float2 {
+                    0%{transform: translate(0, 0)}
+                    50%{transform: translate(-5px, -5px)}
+                    100%{transform: translate(0, 0)}
+                }
+
+                .triangle-float2 {
+                    animation: float2 4s infinite;
+                }
+
+                @keyframes float3 {
+                    0%{transform: translate(0, 0)}
+                    50%{transform: translate(0, -10px)}
+                    100%{transform: translate(0, 0)}
+                }
+
+                .triangle-float3 {
+                    animation: float3 6s infinite;
+                }
+            </style></defs></svg>
